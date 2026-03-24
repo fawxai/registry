@@ -1,0 +1,23 @@
+name = "weather"
+version = "1.0.0"
+description = "Current weather and 3-day forecasts via Open-Meteo. No API key required."
+author = "Fawx Team"
+api_version = "host_api_v1"
+capabilities = ["network"]
+entry_point = "run"
+
+[[tools]]
+name = "weather"
+description = "Get current weather conditions and a 3-day forecast for any location"
+
+[[tools.parameters]]
+name = "location"
+type = "string"
+description = "City name or location to look up"
+required = true
+
+[[tools.parameters]]
+name = "units"
+type = "string"
+description = "Temperature units: 'celsius' or 'fahrenheit' (default: celsius)"
+required = false

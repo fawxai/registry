@@ -1,0 +1,53 @@
+name = "github"
+version = "1.0.0"
+description = "GitHub integration: create and manage PRs, issues, and comments via the GitHub API."
+author = "Fawx Team"
+api_version = "host_api_v1"
+capabilities = ["network"]
+entry_point = "run"
+
+[[tools]]
+name = "github"
+description = "Manage GitHub pull requests and issues"
+
+[[tools.parameters]]
+name = "action"
+type = "string"
+description = "Action: create_pr, comment_pr, list_prs, view_pr, list_issues, create_issue"
+required = true
+
+[[tools.parameters]]
+name = "repo"
+type = "string"
+description = "Repository in owner/name format"
+required = true
+
+[[tools.parameters]]
+name = "title"
+type = "string"
+description = "Title for new PR or issue"
+required = false
+
+[[tools.parameters]]
+name = "body"
+type = "string"
+description = "Body text for PR, issue, or comment"
+required = false
+
+[[tools.parameters]]
+name = "number"
+type = "string"
+description = "PR or issue number (for view, comment)"
+required = false
+
+[[tools.parameters]]
+name = "head"
+type = "string"
+description = "Source branch for PR"
+required = false
+
+[[tools.parameters]]
+name = "base"
+type = "string"
+description = "Target branch for PR (default: main)"
+required = false

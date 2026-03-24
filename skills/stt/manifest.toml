@@ -1,0 +1,23 @@
+name = "stt"
+version = "1.0.0"
+description = "Speech-to-text transcription via OpenAI Whisper API."
+author = "Fawx Team"
+api_version = "host_api_v1"
+capabilities = ["network"]
+entry_point = "run"
+
+[[tools]]
+name = "transcribe"
+description = "Transcribe audio to text using Whisper"
+
+[[tools.parameters]]
+name = "audio_url"
+type = "string"
+description = "URL of the audio file to transcribe"
+required = true
+
+[[tools.parameters]]
+name = "language"
+type = "string"
+description = "Language hint (ISO 639-1 code, e.g. 'en')"
+required = false

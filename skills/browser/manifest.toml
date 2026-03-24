@@ -1,0 +1,39 @@
+name = "browser"
+version = "1.0.0"
+description = "Web search via Brave Search API and page content fetching."
+author = "Fawx Team"
+api_version = "host_api_v1"
+capabilities = ["network"]
+entry_point = "run"
+
+[[tools]]
+name = "web_search"
+description = "Search the web using Brave Search API"
+
+[[tools.parameters]]
+name = "query"
+type = "string"
+description = "Search query"
+required = true
+
+[[tools.parameters]]
+name = "count"
+type = "string"
+description = "Number of results (default: 5, max: 10)"
+required = false
+
+[[tools]]
+name = "web_fetch"
+description = "Fetch and extract readable content from a URL"
+
+[[tools.parameters]]
+name = "url"
+type = "string"
+description = "URL to fetch"
+required = true
+
+[[tools.parameters]]
+name = "max_length"
+type = "string"
+description = "Maximum content length in characters (default: 10000)"
+required = false

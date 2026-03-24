@@ -1,0 +1,17 @@
+name = "calculator"
+version = "1.0.0"
+description = "Evaluate mathematical expressions. Pure computation, no external access."
+author = "Fawx Team"
+api_version = "host_api_v1"
+capabilities = []
+entry_point = "run"
+
+[[tools]]
+name = "calculator"
+description = "Evaluate a mathematical expression and return the result"
+
+[[tools.parameters]]
+name = "expression"
+type = "string"
+description = "Math expression to evaluate, e.g. '(2 + 3) * 4 / 2'"
+required = true

@@ -1,0 +1,29 @@
+name = "vision"
+version = "1.0.0"
+description = "Image analysis via Anthropic or OpenAI vision APIs."
+author = "Fawx Team"
+api_version = "host_api_v1"
+capabilities = ["network"]
+entry_point = "run"
+
+[[tools]]
+name = "analyze_image"
+description = "Analyze an image using a vision model"
+
+[[tools.parameters]]
+name = "image_url"
+type = "string"
+description = "URL of the image to analyze"
+required = true
+
+[[tools.parameters]]
+name = "prompt"
+type = "string"
+description = "What to analyze about the image (default: describe in detail)"
+required = false
+
+[[tools.parameters]]
+name = "provider"
+type = "string"
+description = "Vision provider: anthropic or openai (default: anthropic)"
+required = false

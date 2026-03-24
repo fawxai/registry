@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "skills": [
+    {
+      "name": "weather",
+      "version": "1.0.0",
+      "description": "Current weather and 3-day forecasts via Open-Meteo. No API key required.",
+      "author": "Fawx Team",
+      "capabilities": ["network"],
+      "repo": "https://github.com/fawxai/weather"
+    },
+    {
+      "name": "calculator",
+      "version": "1.0.0",
+      "description": "Evaluate mathematical expressions. Pure computation, no external access.",
+      "author": "Fawx Team",
+      "capabilities": [],
+      "repo": "https://github.com/fawxai/calculator"
+    },
+    {
+      "name": "browser",
+      "version": "1.0.0",
+      "description": "Web search via Brave Search API and page content fetching. Requires Brave API key.",
+      "author": "Fawx Team",
+      "capabilities": ["network"],
+      "repo": "https://github.com/fawxai/browser"
+    },
+    {
+      "name": "github",
+      "version": "1.0.0",
+      "description": "GitHub integration: create and manage PRs, issues, and comments via the GitHub API.",
+      "author": "Fawx Team",
+      "capabilities": ["network"],
+      "repo": "https://github.com/fawxai/github"
+    },
+    {
+      "name": "canvas",
+      "version": "1.0.0",
+      "description": "Render tables, charts, and documents as formatted text output.",
+      "author": "Fawx Team",
+      "capabilities": [],
+      "repo": "https://github.com/fawxai/canvas"
+    },
+    {
+      "name": "vision",
+      "version": "1.0.0",
+      "description": "Image analysis via Anthropic or OpenAI vision APIs. Requires provider API key.",
+      "author": "Fawx Team",
+      "capabilities": ["network"],
+      "repo": "https://github.com/fawxai/vision"
+    },
+    {
+      "name": "tts",
+      "version": "1.0.0",
+      "description": "Text-to-speech via OpenAI's audio API. Requires OpenAI API key.",
+      "author": "Fawx Team",
+      "capabilities": ["network"],
+      "repo": "https://github.com/fawxai/tts"
+    },
+    {
+      "name": "stt",
+      "version": "1.0.0",
+      "description": "Speech-to-text transcription via OpenAI Whisper API. Requires OpenAI API key.",
+      "author": "Fawx Team",
+      "capabilities": ["network"],
+      "repo": "https://github.com/fawxai/stt"
+    },
+    {
+      "name": "scheduler",
+      "version": "1.0.0",
+      "description": "Cron-based scheduling, reminders, and recurring jobs with persistent storage.",
+      "author": "Fawx Team",
+      "capabilities": ["storage"],
+      "repo": "https://github.com/fawxai/scheduler"
+    }
+  ]
+}

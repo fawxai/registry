@@ -1,0 +1,49 @@
+name = "canvas"
+version = "1.0.0"
+description = "Render tables, charts, and documents as formatted text output."
+author = "Fawx Team"
+api_version = "host_api_v1"
+capabilities = []
+entry_point = "run"
+
+[[tools]]
+name = "render_table"
+description = "Render structured data as a formatted table"
+
+[[tools.parameters]]
+name = "headers"
+type = "string"
+description = "JSON array of column headers"
+required = true
+
+[[tools.parameters]]
+name = "rows"
+type = "string"
+description = "JSON array of row arrays"
+required = true
+
+[[tools]]
+name = "render_chart"
+description = "Render data as a text-based chart (bar, pie, or line)"
+
+[[tools.parameters]]
+name = "chart_type"
+type = "string"
+description = "Chart type: bar, pie, or line"
+required = true
+
+[[tools.parameters]]
+name = "data"
+type = "string"
+description = "JSON object with labels and values arrays"
+required = true
+
+[[tools]]
+name = "render_document"
+description = "Render a structured document with sections"
+
+[[tools.parameters]]
+name = "sections"
+type = "string"
+description = "JSON array of section objects with title and content"
+required = true

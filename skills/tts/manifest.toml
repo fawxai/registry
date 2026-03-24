@@ -1,0 +1,29 @@
+name = "tts"
+version = "1.0.0"
+description = "Text-to-speech via OpenAI's audio API."
+author = "Fawx Team"
+api_version = "host_api_v1"
+capabilities = ["network"]
+entry_point = "run"
+
+[[tools]]
+name = "speak"
+description = "Convert text to speech audio"
+
+[[tools.parameters]]
+name = "text"
+type = "string"
+description = "Text to convert to speech"
+required = true
+
+[[tools.parameters]]
+name = "voice"
+type = "string"
+description = "Voice: alloy, echo, fable, onyx, nova, or shimmer (default: alloy)"
+required = false
+
+[[tools.parameters]]
+name = "speed"
+type = "string"
+description = "Speech speed multiplier (default: 1.0)"
+required = false
