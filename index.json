@@ -6,8 +6,11 @@
       "version": "1.0.0",
       "description": "Current weather and 3-day forecasts via Open-Meteo. No API key required.",
       "author": "Fawx Team",
-      "capabilities": ["network"],
-      "repo": "https://github.com/fawxai/weather"
+      "capabilities": [
+        "network"
+      ],
+      "repo": "https://github.com/fawxai/weather",
+      "size_bytes": 114960
     },
     {
       "name": "calculator",
@@ -15,23 +18,30 @@
       "description": "Evaluate mathematical expressions. Pure computation, no external access.",
       "author": "Fawx Team",
       "capabilities": [],
-      "repo": "https://github.com/fawxai/calculator"
+      "repo": "https://github.com/fawxai/calculator",
+      "size_bytes": 109070
     },
     {
       "name": "browser",
       "version": "1.0.0",
       "description": "Web search via Brave Search API and page content fetching. Requires Brave API key.",
       "author": "Fawx Team",
-      "capabilities": ["network"],
-      "repo": "https://github.com/fawxai/browser"
+      "capabilities": [
+        "network"
+      ],
+      "repo": "https://github.com/fawxai/browser",
+      "size_bytes": 126427
     },
     {
       "name": "github",
       "version": "1.0.0",
       "description": "GitHub integration: create and manage PRs, issues, and comments via the GitHub API.",
       "author": "Fawx Team",
-      "capabilities": ["network"],
-      "repo": "https://github.com/fawxai/github"
+      "capabilities": [
+        "network"
+      ],
+      "repo": "https://github.com/fawxai/github",
+      "size_bytes": 248093
     },
     {
       "name": "canvas",
@@ -39,39 +49,52 @@
       "description": "Render tables, charts, and documents as formatted text output.",
       "author": "Fawx Team",
       "capabilities": [],
-      "repo": "https://github.com/fawxai/canvas"
+      "repo": "https://github.com/fawxai/canvas",
+      "size_bytes": 187001
     },
     {
       "name": "vision",
       "version": "1.0.0",
       "description": "Image analysis via Anthropic or OpenAI vision APIs. Requires provider API key.",
       "author": "Fawx Team",
-      "capabilities": ["network"],
-      "repo": "https://github.com/fawxai/vision"
+      "capabilities": [
+        "network"
+      ],
+      "repo": "https://github.com/fawxai/vision",
+      "size_bytes": 120136
     },
     {
       "name": "tts",
       "version": "1.0.0",
       "description": "Text-to-speech via OpenAI's audio API. Requires OpenAI API key.",
       "author": "Fawx Team",
-      "capabilities": ["network"],
-      "repo": "https://github.com/fawxai/tts"
+      "capabilities": [
+        "network"
+      ],
+      "repo": "https://github.com/fawxai/tts",
+      "size_bytes": 114691
     },
     {
       "name": "stt",
       "version": "1.0.0",
       "description": "Speech-to-text transcription via OpenAI Whisper API. Requires OpenAI API key.",
       "author": "Fawx Team",
-      "capabilities": ["network"],
-      "repo": "https://github.com/fawxai/stt"
+      "capabilities": [
+        "network"
+      ],
+      "repo": "https://github.com/fawxai/stt",
+      "size_bytes": 131484
     },
     {
       "name": "scheduler",
       "version": "1.0.0",
       "description": "Cron-based scheduling, reminders, and recurring jobs with persistent storage.",
       "author": "Fawx Team",
-      "capabilities": ["storage"],
-      "repo": "https://github.com/fawxai/scheduler"
+      "capabilities": [
+        "storage"
+      ],
+      "repo": "https://github.com/fawxai/scheduler",
+      "size_bytes": 97518
     }
   ]
 }
